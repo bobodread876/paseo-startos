@@ -25,8 +25,8 @@
 
 ## Image and Container Runtime
 
-The image is a **child of the official upstream image**, pinned by tag and digest:
-`ghcr.io/getpaseo/paseo:0.11.2`. The Dockerfile adds the coding-agent CLIs Paseo
+The [Dockerfile](Dockerfile) pins the official `ghcr.io/getpaseo/paseo` image by tag
+and digest. It adds the coding-agent CLIs Paseo
 orchestrates (pinned): `@anthropic-ai/claude-code`, `@openai/codex`,
 `opencode-ai`, following the pattern from upstream's `docker/Dockerfile.agents.example`.
 
