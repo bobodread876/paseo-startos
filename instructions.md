@@ -10,7 +10,7 @@ Paseo is the agentic development environment: run coding agents (Claude Code, Co
 
 ## What you get on StartOS
 
-- The official Paseo daemon (v0.11.2) serving the full Paseo web UI on the **Web UI** interface.
+- The official Paseo daemon serving the full Paseo web UI on the **Web UI** interface.
 - The Claude Code, Codex, and OpenCode CLIs preinstalled inside the container, so agents run immediately after you sign them in.
 - One persistent data volume (Paseo's home directory) that holds daemon state, workspaces, worktrees, and your agent credentials. StartOS backups capture it.
 
