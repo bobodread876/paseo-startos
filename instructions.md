@@ -37,6 +37,8 @@ Paseo is the agentic development environment: run coding agents (Claude Code, Co
 
 5. From inside the Paseo UI, sign in to each agent provider you want to use (Claude, Codex, etc.) or configure API keys. Credentials persist across restarts.
 
+If you use custom OpenCode settings from v1, see the [OpenCode v1 migration guide](https://opencode.ai/docs/migrate-v1/).
+
 ## Rotating the password
 
 Use the **Set Password** action again at any time. The service restarts with the new password automatically.

@@ -11,14 +11,18 @@
 # /api/health. StartOS drives it with its own entrypoint contract
 # (sdk.useEntrypoint() + runAsInit) and passes PASEO_PASSWORD/PASEO_HOSTNAMES
 # via env at runtime.
-FROM ghcr.io/getpaseo/paseo:0.18.1@sha256:e9f76774d008f3eed51c08e4fc16905874031735e7cf527cc013b3ec4dc529f7
+FROM ghcr.io/getpaseo/paseo:0.19.2@sha256:59b50665006dfd3d2bebfdf82211650bb70a22eaa74e8b8fd505371e21661851
 
 USER root
 
 # Coding-agent CLIs. Pinned for reproducible builds; bump alongside the Paseo
 # version when updating the package (see UPDATING.md).
-RUN npm install -g --no-audit --no-fund \
-      @anthropic-ai/claude-code@2.1.332 \
-      @openai/codex@0.172.0 \
-      opencode-ai@1.19.6 \
-    && npm cache clean --force
+# Keep npm lifecycle scripts out of the home directory used by the daemon.
+RUN install_home="$(mktemp -d)" \
+    && export HOME="$install_home" \
+    && unset XDG_CONFIG_HOME XDG_DATA_HOME XDG_STATE_HOME XDG_CACHE_HOME \
+    && npm install -g --no-audit --no-fund \
+      @anthropic-ai/claude-code@2.1.337 \
+      @openai/codex@0.174.0 \
+      @opencode/cli@2.4.5 \
+    && rm -rf "$install_home"
