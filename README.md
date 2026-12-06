@@ -28,7 +28,7 @@
 The [Dockerfile](Dockerfile) pins the official `ghcr.io/getpaseo/paseo` image by tag
 and digest. It adds the coding-agent CLIs Paseo
 orchestrates (pinned): `@anthropic-ai/claude-code`, `@openai/codex`,
-`opencode-ai`, following the pattern from upstream's `docker/Dockerfile.agents.example`.
+`@opencode/cli` (OpenCode v2), following the pattern from upstream's `docker/Dockerfile.agents.example`.
 
 Architectures: `x86_64`, `aarch64`.
 
