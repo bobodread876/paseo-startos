@@ -1,18 +1,18 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.20.3:0',
+  version: '0.21.1:0',
   releaseNotes: {
     en_US:
-      'Improves performance in long Claude sessions and identifies the MCP server and tool on approval cards.',
+      'Requires approval for setup commands from untrusted pull requests and fixes daemon sign-in with a password.',
     es_ES:
-      'Mejora el rendimiento de las sesiones largas de Claude e identifica el servidor y la herramienta MCP al pedir aprobación.',
+      'Exige aprobación para los comandos de configuración de solicitudes de cambio no confiables y corrige el inicio de sesión con contraseña en el servicio.',
     de_DE:
-      'Beschleunigt lange Claude-Sitzungen und zeigt MCP-Server und Werkzeug bei Freigaben an.',
+      'Einrichtungsbefehle aus nicht vertrauenswürdigen Pull Requests erfordern eine Freigabe. Die Anmeldung am Dienst per Passwort funktioniert wieder.',
     pl_PL:
-      'Przyspiesza długie sesje Claude i pokazuje serwer oraz narzędzie MCP przy zatwierdzaniu.',
+      'Polecenia konfiguracji z niezaufanych pull requestów wymagają zgody. Poprawiono logowanie do usługi za pomocą hasła.',
     fr_FR:
-      'Accélère les longues sessions Claude et indique le serveur et l’outil MCP lors des demandes d’approbation.',
+      'Les commandes de configuration issues de pull requests non fiables nécessitent une approbation. La connexion au service par mot de passe fonctionne à nouveau.',
   },
   migrations: {
     down: IMPOSSIBLE,
