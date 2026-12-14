@@ -1,18 +1,18 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.21.1:0',
+  version: '0.21.3:0',
   releaseNotes: {
     en_US:
-      'Requires approval for setup commands from untrusted pull requests and fixes daemon sign-in with a password.',
+      'You can reopen Codex conversations with large generated images. When OpenCode settings differ, Paseo keeps API keys out of the warning log. [Release notes](https://github.com/getpaseo/paseo/releases/tag/v0.21.3)',
     es_ES:
-      'Exige aprobación para los comandos de configuración de solicitudes de cambio no confiables y corrige el inicio de sesión con contraseña en el servicio.',
+      'Ya puedes volver a abrir conversaciones de Codex con imágenes grandes generadas. Cuando la configuración de OpenCode difiere, Paseo omite las claves de API del aviso en el registro. [Notas de la versión](https://github.com/getpaseo/paseo/releases/tag/v0.21.3)',
     de_DE:
-      'Einrichtungsbefehle aus nicht vertrauenswürdigen Pull Requests erfordern eine Freigabe. Die Anmeldung am Dienst per Passwort funktioniert wieder.',
+      'Codex-Chats mit großen generierten Bildern lassen sich wieder öffnen. Bei abweichenden OpenCode-Einstellungen protokolliert Paseo die Warnung ohne API-Schlüssel. [Versionshinweise](https://github.com/getpaseo/paseo/releases/tag/v0.21.3)',
     pl_PL:
-      'Polecenia konfiguracji z niezaufanych pull requestów wymagają zgody. Poprawiono logowanie do usługi za pomocą hasła.',
+      'Można ponownie otwierać rozmowy w Codex z dużymi wygenerowanymi obrazami. Gdy ustawienia OpenCode się różnią, Paseo pomija klucze API w ostrzeżeniu zapisywanym w dzienniku. [Informacje o wydaniu](https://github.com/getpaseo/paseo/releases/tag/v0.21.3)',
     fr_FR:
-      'Les commandes de configuration issues de pull requests non fiables nécessitent une approbation. La connexion au service par mot de passe fonctionne à nouveau.',
+      'Vous pouvez à nouveau ouvrir les conversations Codex contenant de grandes images générées. En cas de différence entre les paramètres OpenCode, Paseo exclut les clés API des avertissements du journal. [Notes de version](https://github.com/getpaseo/paseo/releases/tag/v0.21.3)',
   },
   migrations: {
     down: IMPOSSIBLE,
