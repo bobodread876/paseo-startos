@@ -1,18 +1,18 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.21.3:0',
+  version: '0.21.4:0',
   releaseNotes: {
     en_US:
-      'You can reopen Codex conversations with large generated images. When OpenCode settings differ, Paseo keeps API keys out of the warning log. [Release notes](https://github.com/getpaseo/paseo/releases/tag/v0.21.3)',
+      'You can switch providers in existing chats even when saved settings are out of date. Returning to a tab keeps your place in the conversation. [Release notes](https://github.com/getpaseo/paseo/releases/tag/v0.21.4)',
     es_ES:
-      'Ya puedes volver a abrir conversaciones de Codex con imágenes grandes generadas. Cuando la configuración de OpenCode difiere, Paseo omite las claves de API del aviso en el registro. [Notas de la versión](https://github.com/getpaseo/paseo/releases/tag/v0.21.3)',
+      'Ahora puedes cambiar de proveedor en un chat aunque los ajustes guardados estén desactualizados. Al volver a una pestaña, sigues en el mismo punto de la conversación. [Notas de la versión](https://github.com/getpaseo/paseo/releases/tag/v0.21.4)',
     de_DE:
-      'Codex-Chats mit großen generierten Bildern lassen sich wieder öffnen. Bei abweichenden OpenCode-Einstellungen protokolliert Paseo die Warnung ohne API-Schlüssel. [Versionshinweise](https://github.com/getpaseo/paseo/releases/tag/v0.21.3)',
+      'In laufenden Chats kannst du den Anbieter auch bei veralteten Einstellungen wechseln. Wenn du zum Tab zurückkehrst, bleibt deine Leseposition erhalten. [Versionshinweise](https://github.com/getpaseo/paseo/releases/tag/v0.21.4)',
     pl_PL:
-      'Można ponownie otwierać rozmowy w Codex z dużymi wygenerowanymi obrazami. Gdy ustawienia OpenCode się różnią, Paseo pomija klucze API w ostrzeżeniu zapisywanym w dzienniku. [Informacje o wydaniu](https://github.com/getpaseo/paseo/releases/tag/v0.21.3)',
+      'Możesz zmienić dostawcę w istniejącej rozmowie nawet przy nieaktualnych ustawieniach. Po powrocie do karty zobaczysz ten sam fragment rozmowy. [Informacje o wydaniu](https://github.com/getpaseo/paseo/releases/tag/v0.21.4)',
     fr_FR:
-      'Vous pouvez à nouveau ouvrir les conversations Codex contenant de grandes images générées. En cas de différence entre les paramètres OpenCode, Paseo exclut les clés API des avertissements du journal. [Notes de version](https://github.com/getpaseo/paseo/releases/tag/v0.21.3)',
+      'Vous pouvez changer de fournisseur dans une conversation même si les réglages enregistrés sont obsolètes. Quand vous revenez dans un onglet, vous retrouvez votre place dans la conversation. [Notes de version](https://github.com/getpaseo/paseo/releases/tag/v0.21.4)',
   },
   migrations: {
     down: IMPOSSIBLE,
